@@ -1,6 +1,8 @@
 <script setup lang="ts">
 import Header from './components/Header.vue'
 import Balance from './components/Balance.vue'
+import IncomeExpenses from './components/IncomeExpenses.vue'
+import TransactionHistory from './components/TransactionHistory.vue'
 </script>
 
 <template>
@@ -8,6 +10,8 @@ import Balance from './components/Balance.vue'
   <Header />
   <div class="container">
     <Balance />
+    <IncomeExpenses />
+    <TransactionHistory />
   </div>
 
 
