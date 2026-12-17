@@ -36,5 +36,5 @@ export const useTransactionStore = defineStore ('transaction', () =>{
 
 
 
-    return {transactions, total}
+    return {transactions, total, income, expenses}
 })
