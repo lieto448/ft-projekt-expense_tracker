@@ -11,7 +11,8 @@
     </div>
 
     <div class="form-control">
-      <label for="amount">Množstvo <br />
+      <label for="amount">Množstvo
+        ( format 9.99 )
       </label>
       <input
           type="text"
