@@ -9,10 +9,10 @@
       <label for="text">Text</label>
       <input type="text" id="text" placeholder="Zadajte text..." />
     </div>
+
     <div class="form-control">
       <label for="amount">Množstvo <br />
-        ( )</label
-      >
+      </label>
       <input
           type="text"
           id="amount"
