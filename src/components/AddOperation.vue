@@ -1,6 +1,10 @@
 <script setup lang="ts">
 import {ref} from "vue";
 import {useToast} from "vue-toast-notification"
+import {useTransactionStore} from "@/stores/transaction.ts";
+
+const transactionStore = useTransactionStore();
+
 
 const toast = useToast()
 const text = ref("")
@@ -11,6 +15,15 @@ const onSubmit = () => {
     toast.error('Obidve polia musia byť vyplnené');
     return;
   }
+
+  transactionStore.addTransaction({
+    id: transactionStore.generateId(),
+    text: text.value,
+    amount: parseFloat(amount.value)
+  })
+
+  text.value = "";
+  amount.value = "";
 }
 
 </script>
@@ -24,7 +37,7 @@ const onSubmit = () => {
     </div>
 
     <div class="form-control">
-      <label for="amount">Množstvo
+      <label for="amount">Množstvo<br />
         ( format 9.99 )
       </label>
       <input

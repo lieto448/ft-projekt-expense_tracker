@@ -12,7 +12,7 @@ const transactions = transactionStore.transactions;
         :key="transaction.id"
         :class="transaction.amount < 0 ? 'minus' : 'plus'">
       {{ transaction.text }} <span>${{ transaction.amount }}</span>
-      <button class="delete-btn" @click="deleteTransaction(transaction.id)">
+      <button class="delete-btn" @click="transactionStore.deleteTransaction(transaction.id)">
       x
     </button>
     </li>

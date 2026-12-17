@@ -34,8 +34,18 @@ export const useTransactionStore = defineStore ('transaction', () =>{
         }
     )
 
+    function addTransaction(operation: { id: number; text: string; amount: number }) {
+        transactions.value.push(operation)
+    }
+
+    const generateId = () =>{
+        return Math.floor(Math.random() * 1000000)
+    }
+
+    function deleteTransaction(id: number) {
+        transactions.value = transactions.value.filter(entry => entry.id !== id)
+    }
 
 
-
-    return {transactions, total, income, expenses}
+    return {transactions, total, income, expenses, addTransaction, generateId, deleteTransaction}
 })
