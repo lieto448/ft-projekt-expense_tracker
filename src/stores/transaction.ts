@@ -44,6 +44,7 @@ export const useTransactionStore = defineStore ('transaction', () =>{
 
     function deleteTransaction(id: number) {
         transactions.value = transactions.value.filter(entry => entry.id !== id)
+        console.log("delete sa stlacil")
     }
 
 
