@@ -9,13 +9,13 @@ const router = createRouter({
       path: '/',
       name: 'header',
       component: () => import('../components/Header.vue')
-    }
+    },
       /*
     {
       path: '/',
       name: 'home',
       component: HomeView,
-    },
+    }, */
     {
       path: '/about',
       name: 'about',
@@ -25,7 +25,7 @@ const router = createRouter({
       component: () => import('../views/AboutView.vue'),
     },
 
-       */
+
   ],
 })
 

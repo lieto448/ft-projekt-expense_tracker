@@ -1,9 +1,12 @@
 <script setup lang="ts">
-
+import Navbar from "@/components/Navbar.vue";
+import { RouterLink, RouterView } from 'vue-router'
 </script>
 
 <template>
+  <Navbar />
   <h2>Tracker Výdavkov</h2>
+  <RouterView />
 </template>
 
 <style scoped>
